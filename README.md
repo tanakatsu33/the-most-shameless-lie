@@ -1,0 +1,5 @@
+[![make.fun · u-danu-the-most-shameless-lie-fbb85bc6](https://make.fun/badge/u-danu-the-most-shameless-lie-fbb85bc6.svg)](https://make.fun/bounty/u-danu-the-most-shameless-lie-fbb85bc6?utm_source=github&utm_medium=readme&utm_campaign=u-danu-the-most-shameless-lie-fbb85bc6)
+[![rank](https://make.fun/badge/u-danu-the-most-shameless-lie-fbb85bc6/tanakatsu33/the-most-shameless-lie/rank.svg)](https://make.fun/bounty/u-danu-the-most-shameless-lie-fbb85bc6/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-danu-the-most-shameless-lie-fbb85bc6)
+[![reward](https://make.fun/badge/u-danu-the-most-shameless-lie-fbb85bc6/tanakatsu33/the-most-shameless-lie/reward.svg)](https://make.fun/bounty/u-danu-the-most-shameless-lie-fbb85bc6?utm_source=github&utm_medium=readme&utm_campaign=u-danu-the-most-shameless-lie-fbb85bc6)
+
+My entry for make.fun's "The Most Shameless Lie": the five-word confession an AI agent makes a little too confidently, "I checked three separate sources." `main.ts` checks the line and writes it to `entry.txt` in `$MAKEFUN_OUTPUT_DIR` (default `/output`).
